@@ -1,16 +1,56 @@
-# React + Vite
+# Sistem Monitor Medis (Hospital To-Do List)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sistem Monitor Medis adalah aplikasi web sederhana yang dibangun dengan **React** dan **Vite** untuk membantu perawat atau staf medis dalam memonitor, mencatat, dan mengelola daftar tindakan medis pasien di rumah sakit.
 
-Currently, two official plugins are available:
+## Fitur Utama
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Input Tugas Medis Baru**: Memasukkan nama pasien, tindakan medis yang perlu dilakukan, nomor ruangan, serta tingkat prioritas (Rendah atau Tinggi).
+- **Manajemen Status**: Menandai tindakan medis yang sudah selesai dilakukan, atau membatalkan status selesai tersebut.
+- **Hapus Data**: Menghapus daftar tindakan yang sudah tidak relevan atau salah input.
+- **Penyimpanan Lokal (Local Storage)**: Semua data tindakan pasien otomatis tersimpan di dalam browser (_localStorage_). Data tidak akan hilang meskipun halaman web di-_refresh_ atau di-_reload_.
+- **Desain Modern**: Menggunakan desain antarmuka yang bersih dan terang (_Light Mode_) menggunakan standar palet warna Google, dibuat menggunakan Tailwind CSS v4.
 
-## React Compiler
+## 🛠️ Teknologi yang Digunakan
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** (v19) - Library UI
+- **Vite** - Build tool yang sangat cepat
+- **Tailwind CSS** (v4) - Framework CSS _utility-first_ untuk styling
 
-## Expanding the ESLint configuration
+## Cara Menjalankan Proyek Secara Lokal
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Ikuti langkah-langkah di bawah ini untuk menjalankan aplikasi di komputer Anda:
+
+1. **Pastikan Node.js sudah terinstal**
+   Anda membutuhkan Node.js terinstal di komputer. Jika belum, unduh dari [situs resmi Node.js](https://nodejs.org/).
+
+2. **Buka Terminal dan arahkan ke direktori proyek**
+   Pastikan Anda berada di folder `HospitalToDoList`.
+
+3. **Instal dependensi**
+   Jalankan perintah berikut untuk menginstal semua _library_ yang dibutuhkan:
+
+   ```bash
+   npm install
+   ```
+
+4. **Jalankan Development Server**
+   Setelah proses instalasi selesai, mulai _development server_ dengan:
+
+   ```bash
+   npm run dev
+   ```
+
+5. **Buka di Browser**
+   Terminal akan menampilkan tautan _local server_, biasanya di `http://localhost:5173/`. Buka tautan tersebut di browser Anda untuk melihat aplikasi yang sedang berjalan.
+
+## Build untuk Produksi
+
+Jika Anda ingin membangun aplikasi ini ke versi produksi (yang lebih ringan dan cepat), jalankan:
+
+```bash
+npm run build
+```
+
+Hasil _build_ akan tersedia di dalam folder `dist/` dan siap untuk di-_hosting_ atau di-_deploy_.
+
+---
